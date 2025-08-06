@@ -1,6 +1,6 @@
 {
   "name": "@lucianaib/mind-map-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "一个用于生成思维导图的 MCP 服务器",
   "main": "dist/index.js",
   "type": "module",
