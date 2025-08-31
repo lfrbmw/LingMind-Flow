@@ -2,6 +2,11 @@
 
 基于Coze工作流+通义灵码的思维导图 MCP (Model Context Protocol) 服务器。
 
+名称：LingMind Flow
+Ling：源自“通义灵码”中的“灵”（Ling），代表智能、灵感、AI 生成能力。
+Mind：代表“思维导图”，突出核心功能。
+Flow：代表“Coze 工作流”（workflow），强调流程自动化与节点编排。
+
 ## 功能特性
 
 - 🧠 根据文本内容自动生成思维导图
