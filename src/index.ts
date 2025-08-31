@@ -15,7 +15,7 @@ class MindMapMCPServer {
 
   constructor() {
     this.server = new Server({
-      name: '@lucianaib/mind-map-mcp',
+      name: '基于Coze工作流+通义灵码的思维导图 MCP',
       version: '1.0.0',
     });
 
@@ -148,7 +148,7 @@ class MindMapMCPServer {
   async run(): Promise<void> {
     const transport = new StdioServerTransport();
     await this.server.connect(transport);
-    console.error('思维导图 MCP 服务器已启动');
+    console.error('基于Coze工作流+通义灵码的思维导图 MCP 服务器已启动');
   }
 }
 

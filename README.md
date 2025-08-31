@@ -1,6 +1,6 @@
-# @lucianaib/mind-map-mcp
+# 基于Coze工作流+通义灵码的思维导图 MCP——LingMind Flow
 
-一个用于生成思维导图的 MCP (Model Context Protocol) 服务器。
+基于Coze工作流+通义灵码的思维导图 MCP (Model Context Protocol) 服务器。
 
 ## 功能特性
 
@@ -121,7 +121,7 @@ npm run dev
 ### 项目结构
 
 ```
-Mind-map-mcp/
+基于Coze工作流+通义灵码的思维导图 MCP/
 ├── src/
 │   └── index.ts          # 主要的 MCP 服务器代码
 ├── dist/                 # 编译后的 JavaScript 文件
